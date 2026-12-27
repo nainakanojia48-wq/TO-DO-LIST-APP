@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Todo App</title>
+
+    <link rel="stylesheet" href="list.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Navbar -->
+        <nav class="navbar">
+
+            <h2>TaskFlow.</h2>
+
+            <button id="themeToggle">🌙</button>
+
+        </nav>
+
+        <!-- Heading -->
+        <header class="header">
+
+            <h1>Manage Your Tasks</h1>
+
+            <p>Organize your day, one task at a time.</p>
+
+        </header>
+
+        <!-- Add Task Section -->
+        <section class="add-task">
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What do you need to do?"
+            >
+
+            <select id="categoryInput">
+
+                <option value="Personal">Personal</option>
+                <option value="Work">Work</option>
+                <option value="Study">Study</option>
+                <option value="Shopping">Shopping</option>
+
+            </select>
+
+            <button id="addBtn">+ Add Task</button>
+
+        </section>
+
+        <!-- Statistics -->
+        <section class="stats">
+
+            <div class="stat-card">
+                <h2 id="totalTasks">0</h2>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="activeTasks">0</h2>
+                <p>Active</p>
+            </div>
+
+            <div class="stat-card">
+                <h2 id="completedTasks">0</h2>
+                <p>Completed</p>
+            </div>
+
+        </section>
+
+        <!-- Search -->
+        <div class="search-box">
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="🔍 Search your tasks..."
+            >
+
+        </div>
+
+        <!-- Filters -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="All">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="Active">
+                Active
+            </button>
+
+            <button class="filter-btn" data-filter="Completed">
+                Completed
+            </button>
+
+        </div>
+
+        <!-- Category Heading -->
+        <h2 class="task-heading">Your Activities</h2>
+
+        <!-- Task List -->
+        <div id="taskList">
+
+        </div>
+
+    </div>
+
+    <script src="list.js"></script>
+
+</body>
+
+</html>
